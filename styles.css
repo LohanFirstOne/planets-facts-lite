@@ -1,0 +1,264 @@
+body {
+	background-color: #070724;
+	color: white;
+	min-height: 100vh;
+	margin: 0;
+	font-family: "League Spartan";
+	font-weight: 400;
+}
+* {
+	padding: 0px;
+}
+
+@media screen and (max-width: 430px) {
+	header {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+	}
+	h1 {
+		display: flex;
+		flex-direction: row;
+		justify-content: start;
+		align-items: start;
+	}
+	h1,
+	h2,
+	.anto {
+		font-family: "Antonio";
+	}
+	.p {
+		color: rgba(190, 190, 190, 0.6);
+		text-align: center;
+	}
+	ol {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-evenly;
+		align-items: center;
+		width: 100%;
+	}
+	nav {
+		border-top: rgba(190, 190, 190, 0.6) 1px solid;
+		border-bottom: rgba(190, 190, 190, 0.6) 1px solid;
+		width: 100%;
+		padding: 0%;
+	}
+	ul {
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	main {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+		padding: 25px;
+	}
+
+	.wiki {
+		display: flex;
+		flex-direction: row;
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	.grid {
+		display: grid;
+		gap: 15px;
+		grid-template-areas:
+			"rota revo"
+			"rad aver";
+	}
+
+	.rota {
+		padding: 10px;
+		border: solid 1px;
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	.revo {
+		padding: 10px;
+		border: solid 1px;
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	.rad {
+		padding: 10px;
+		border: solid 1px;
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	.aver {
+		padding: 10px;
+		border: solid 1px;
+		color: rgba(190, 190, 190, 0.6);
+	}
+}
+
+@media screen and (min-width: 430px) and (max-width: 760px) {
+	header {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+	}
+
+	h1,
+	h2,
+	.anto {
+		font-family: "Antonio";
+	}
+	.p {
+		color: rgba(190, 190, 190, 0.6);
+		text-align: center;
+	}
+	ol {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-evenly;
+		align-items: center;
+		width: 100%;
+	}
+	nav {
+		border-top: rgba(190, 190, 190, 0.6) 1px solid;
+		border-bottom: rgba(190, 190, 190, 0.6) 1px solid;
+		width: 100%;
+		padding: 0%;
+	}
+	ul {
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	main {
+		display: flex;
+		flex-direction: column;
+		justify-content: start;
+		align-items: start;
+		padding: 25px;
+	}
+
+	.img {
+		justify-self: center;
+                
+	}
+
+	.wiki {
+		display: flex;
+		flex-direction: row;
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	.grid {
+		display: grid;
+		gap: 15px;
+		grid-template-areas: "rota revo rad aver";
+	}
+
+	.rota {
+		padding: 10px;
+		border: solid 1px;
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	.revo {
+		padding: 10px;
+		border: solid 1px;
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	.rad {
+		padding: 10px;
+		border: solid 1px;
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	.aver {
+		padding: 10px;
+		border: solid 1px;
+		color: rgba(190, 190, 190, 0.6);
+	}
+}
+
+@media screen and (min-width : 760px) {
+        header {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+	}
+
+	h1,
+	h2,
+	.anto {
+		font-family: "Antonio";
+	}
+	.p {
+		color: rgba(190, 190, 190, 0.6);
+		text-align: center;
+	}
+	ol {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-evenly;
+		align-items: center;
+		width: 100%;
+	}
+	nav {
+		border-top: rgba(190, 190, 190, 0.6) 1px solid;
+		border-bottom: rgba(190, 190, 190, 0.6) 1px solid;
+		width: 100%;
+		padding: 0%;
+	}
+	ul {
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	main {
+		display: grid ;
+		grid-template-areas: "img 1fr p";
+		padding: 25px;
+
+	}
+
+	.img {
+		justify-self: center;
+                
+	}
+
+	.wiki {
+		display: flex;
+		flex-direction: row;
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	.grid {
+		display: grid;
+		gap: 15px;
+		grid-template-areas: "rota revo rad aver";
+	}
+
+	.rota {
+		padding: 10px;
+		border: solid 1px;
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	.revo {
+		padding: 10px;
+		border: solid 1px;
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	.rad {
+		padding: 10px;
+		border: solid 1px;
+		color: rgba(190, 190, 190, 0.6);
+	}
+
+	.aver {
+		padding: 10px;
+		border: solid 1px;
+		color: rgba(190, 190, 190, 0.6);
+	}
+}
